@@ -53,6 +53,9 @@ const epd_driver_t *epd_active_driver(void) { return &jd9365_dsi_driver; }
 #elif defined(PANEL_DRIVER_ST7305_RLCD)
 #  include "drivers/st7305_rlcd.h"
 const epd_driver_t *epd_active_driver(void) { return &st7305_rlcd_driver; }
+#elif defined(PANEL_DRIVER_JD7601_SPECTRA6)
+#  include "drivers/jd7601_spectra6.h"
+const epd_driver_t *epd_active_driver(void) { return &jd7601_spectra6_driver; }
 #else
 #  error "No PANEL_DRIVER_* selected by the board header."
 #endif
